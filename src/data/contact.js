@@ -16,12 +16,12 @@ export const company = {
 
 /* ---- Primary contact details -------------------------------------------- */
 export const contact = {
-  email: "rubsaltechnonogies@gmail.com",
-  phone: "+1 (555) 027-8841",
+  email: "info@rubsaltech.com",
+  phone: "+34 746 08 23 73",
   // `href` keeps the exact format dialers/maps expect; `label` is what shows.
   location: {
-    label: "Innovation Drive, Suite 400, Austin, TX",
-    mapUrl: "https://www.google.com/maps/search/?api=1&query=Austin,TX",
+    label: "Barcelona, Spain",
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=Barcelona,Spain",
   },
   hours: "Mon–Fri · 9:00am – 6:00pm CT",
 };
@@ -44,51 +44,27 @@ export const socials = [
    ------------------------------------------------------------------------- */
 export const team = [
   {
-    name: "Sahir Malik",
+    name: "Muhammad Osama Jan",
     role: "Founder & Lead Engineer",
     initial: "S",
-    email: "sahir@rubsal.tech",
-    phone: "+1 (555) 027-8842",
-    image: "https://i.pravatar.cc/400?img=12",
+    email: "osama.jan@rubsaltech.com",
+    phone: "+34 746 08 23 73",
+    image: "https://api.iconify.design/mdi:account-circle.svg?color=%2363676B",
     socials: {
-      linkedin: "https://linkedin.com/in/sahirmalik",
-      x: "https://x.com/sahirmalik",
-    },
-  },
-  {
-    name: "Lena Brooks",
-    role: "Head of Design",
-    initial: "L",
-    email: "lena@rubsal.tech",
-    phone: "+1 (555) 027-8843",
-    image: "https://i.pravatar.cc/400?img=45",
-    socials: {
-      linkedin: "https://linkedin.com/in/lenabrooks",
-      instagram: "https://instagram.com/lena.designs",
+      linkedin: "https://www.linkedin.com/in/osamajan/",
+      x: "https://x.com/",
     },
   },
   {
     name: "Omar Raza",
     role: "AI & Data Lead",
     initial: "O",
-    email: "omar@rubsal.tech",
+    email: "omar@rubsaltech.com",
     phone: "+1 (555) 027-8844",
-    image: "https://i.pravatar.cc/400?img=68",
+    image: "https://api.iconify.design/mdi:account-circle.svg?color=%2363676B",
     socials: {
       linkedin: "https://linkedin.com/in/omarraza",
       github: "https://github.com/omarraza",
-    },
-  },
-  {
-    name: "Mia Costa",
-    role: "Product Manager",
-    initial: "M",
-    email: "mia@rubsal.tech",
-    phone: "+1 (555) 027-8845",
-    image: "https://i.pravatar.cc/400?img=47",
-    socials: {
-      linkedin: "https://linkedin.com/in/miacosta",
-      x: "https://x.com/miacosta",
     },
   },
 ];

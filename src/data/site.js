@@ -65,9 +65,9 @@ export const processSteps = [
 export const testimonials = [
   {
     quote:
-      "Rubsal took our vague idea and turned it into a product our customers actually love. They felt like part of our team.",
-    name: "Amara Okafor",
-    role: "Founder, Lumen Retail",
+      "Working with Rubsal Technologies has been an incredible experience. They understood our vision, brought innovative ideas to the table, and transformed our requirements into practical solutions. Their attention to detail, communication, and commitment to delivering quality really set them apart. Highly recommend their team!",
+    name: "Ahmed Sajid",
+    role: "Founder, IMAAR MEP",
   },
   {
     quote:
@@ -78,7 +78,7 @@ export const testimonials = [
   {
     quote:
       "Clear communication, zero jargon, and a dashboard our whole leadership team finally understands. Rare and refreshing.",
-    name: "Priya Nair",
+    name: "Zara Noor",
     role: "VP Data, Finlytics",
   },
 ];
