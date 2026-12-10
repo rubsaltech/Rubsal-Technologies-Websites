@@ -16,7 +16,7 @@ export const company = {
 
 /* ---- Primary contact details -------------------------------------------- */
 export const contact = {
-  email: "info@rubsaltech.com",
+  email: "connect@rubsaltech.com",
   phone: "+34 746 08 23 73",
   // `href` keeps the exact format dialers/maps expect; `label` is what shows.
   location: {

@@ -62,23 +62,25 @@ export const processSteps = [
   },
 ];
 
+
 export const testimonials = [
   {
     quote:
       "Working with Rubsal Technologies has been an incredible experience. They understood our vision, brought innovative ideas to the table, and transformed our requirements into practical solutions. Their attention to detail, communication, and commitment to delivering quality really set them apart. Highly recommend their team!",
     name: "Ahmed Sajid",
-    role: "Founder, IMAAR MEP",
+    country: "gb",
   },
   {
     quote:
       "The automation they built saves us two full days of manual work every week. Honestly a game-changer for our ops.",
     name: "David Chen",
-    role: "COO, Northwind Logistics",
+    country: "es",
   },
   {
     quote:
       "Clear communication, zero jargon, and a dashboard our whole leadership team finally understands. Rare and refreshing.",
     name: "Zara Noor",
-    role: "VP Data, Finlytics",
+    country: "es",
   },
 ];
+

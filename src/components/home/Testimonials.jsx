@@ -1,3 +1,4 @@
+
 import Container from "../ui/Container";
 import SectionHeading from "../ui/SectionHeading";
 import Reveal from "../ui/Reveal";
@@ -17,18 +18,33 @@ export default function Testimonials() {
           {testimonials.map((t, i) => (
             <Reveal key={t.name} delay={i * 0.1}>
               <figure className="flex h-full flex-col rounded-3xl border border-slate-200/70 bg-white p-8 shadow-[0_12px_34px_-22px_rgba(15,23,42,0.3)]">
-                <div className="text-warning-500">{"★★★★★"}</div>
+
+                <div className="text-warning-500">
+                  {"★★★★★"}
+                </div>
+
                 <blockquote className="mt-4 flex-1 text-[1.02rem] leading-relaxed text-ink/90">
                   “{t.quote}”
                 </blockquote>
+
                 <figcaption className="mt-6 flex items-center gap-3 border-t border-slate-100 pt-5">
-                  <span className="grid h-11 w-11 place-items-center rounded-full bg-gradient-to-br from-brand-500 to-accent-600 font-bold text-white">
+
+                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-gradient-to-br from-brand-500 to-accent-600 font-bold text-white">
                     {t.name[0]}
                   </span>
-                  <div>
-                    <p className="font-bold text-ink">{t.name}</p>
-                    <p className="text-sm text-slate">{t.role}</p>
+
+                  <div className="flex items-center gap-2">
+                    <p className="font-bold text-ink">
+                      {t.name}
+                    </p>
+
+                    <img
+                      src={`https://flagcdn.com/w40/${t.country.toLowerCase()}.png`}
+                      alt={`${t.country} flag`}
+                      className="h-4 w-6 rounded-[2px] object-cover"
+                    />
                   </div>
+
                 </figcaption>
               </figure>
             </Reveal>
