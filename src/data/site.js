@@ -73,13 +73,13 @@ export const testimonials = [
   {
     quote:
       "The automation they built saves us two full days of manual work every week. Honestly a game-changer for our ops.",
-    name: "David Chen",
+    name: "Aitor",
     country: "es",
   },
   {
     quote:
       "Clear communication, zero jargon, and a dashboard our whole leadership team finally understands. Rare and refreshing.",
-    name: "Zara Noor",
+    name: "Juan",
     country: "es",
   },
 ];
